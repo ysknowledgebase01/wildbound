@@ -11,6 +11,18 @@ Each day has up to three parts:
 
 ---
 
+## 2026-11-28
+
+### Add-on (v1.581)
+
+- **New minigame: Hide and Seek.** A land's owner or co-owner starts it from Game Mode on a Group Land. Everyone in the land joins within 20 seconds, then the game runs for 5 minutes.
+- **Hiding:** It waits at the marker with a dark screen and can't move: 30 seconds at the start, 15 seconds after every change of It.
+- **Blocks:** a Supply Chest by the marker gives Hide and Seek blocks (dirt, stone, planks, logs, wool and more), as many as you like. Only these can be placed, up to 24 each at a time. Nothing else in the land can be broken, not even by its owner.
+- **Disguise:** hold a Hide and Seek block and crouch to become that block. Crouch again to come out and move to a new spot.
+- **Seeking:** It mines Hide and Seek blocks by hand. One hit on a disguised block, or spotting a hider out in the open, makes that hider the new It, and all their placed blocks break. In the last 30 seconds, hidden blocks give off a small sound and sparkle.
+- Whoever spends the least time as It wins. When the game ends, every block, the chest and the Hide and Seek items are removed.
+- Not checked in game yet.
+
 ## 2026-11-27
 
 ### Add-on (v1.580)
