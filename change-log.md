@@ -13,6 +13,18 @@ Each day has up to three parts:
 
 ## 2026-11-30
 
+### Add-on (v1.583)
+
+- **Kraken rebuilt:** a crowned crimson body with one large eye, eight moving tentacles, hanging charms and three spinning red aura rings replaces its old look.
+- **Air movement:** Kraken now floats, drifts and follows through the air. Wild ones can rise from the sea and drift above it.
+- **New attacks:** a charged red eye beam and volleys of three flying gem charms replace its old attacks.
+- Its health, attack, defence, catch chances and mix recipes are unchanged.
+- Not checked in game yet.
+
+### Website
+
+- The Mob Index has Kraken's new portrait, full-model preview and updated movement stats.
+
 ### Add-on (v1.582)
 
 - **Hide and Seek fixes:**
