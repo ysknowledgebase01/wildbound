@@ -11,6 +11,21 @@ Each day has up to three parts:
 
 ---
 
+## 2026-11-30
+
+### Add-on (v1.582)
+
+- **Hide and Seek fixes:**
+  - **Keeping blocks:** you keep your Hide and Seek blocks for the whole game, even after being It. Only the blocks you placed break when you become It.
+  - **Supply Chests:** one chest for every 2 players (up to 6), spread around the land instead of one chest by the marker where It waits. Each holds 27 kinds of block: more stone, dirt, wood, moss, brick and wool.
+  - **Falling blocks:** while It counts, small stacks of Hide and Seek blocks fall at random spots in the land, so you don't have to run back to a chest.
+  - **Hiding time:** the first hide is 30 seconds plus 5 more for each player past 2, up to 60 seconds. Every round after that is 30 seconds (it was 15).
+  - **Disguise:** crouch to become the block right beside you, even if you don't have that block. If you hold a Hide and Seek block, you become that one instead.
+  - **Coming out:** jump to come out of your disguise. Crouching couldn't bring you out before.
+  - **One spot, 90 seconds:** a disguise starts to sparkle after 60 seconds in the same spot and ends by itself after 90. You can hide again right away somewhere else.
+  - **Compass:** disguised players no longer show on the compass bar. Instead, It's compass letters flash red when It gets close to a disguised player, and faster when very close.
+- Not checked in game yet.
+
 ## 2026-11-28
 
 ### Add-on (v1.581)
