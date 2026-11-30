@@ -13,6 +13,14 @@ Each day has up to three parts:
 
 ## 2026-11-30
 
+### Add-on (v1.584)
+
+- **Kraken recipe:** one Cyclopus + one Nether Guard, both Lv.30 or higher. This replaces all previous Kraken mix recipes.
+
+### Website
+
+- The Mob Index shows the new Kraken recipe and links from both parents. Its old recipe links are removed.
+
 ### Add-on (v1.583)
 
 - **Kraken rebuilt:** a crowned crimson body with one large eye, eight moving tentacles, hanging charms and three spinning red aura rings replaces its old look.
