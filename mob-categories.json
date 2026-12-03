@@ -267,6 +267,10 @@
     "type": "Wild",
     "family": "Bear"
   },
+  "destroyer": {
+    "type": "Metal",
+    "family": "Creeper"
+  },
   "abyscleaver": {
     "type": "Metal",
     "family": "Weapon"
@@ -378,6 +382,10 @@
   "slyfire": {
     "type": "Fire",
     "family": "Fox"
+  },
+  "rocket_creeper": {
+    "type": "Metal",
+    "family": "Creeper"
   },
   "zombie_shark": {
     "type": "Undead",
