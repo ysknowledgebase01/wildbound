@@ -23,6 +23,7 @@ Each day has up to three parts:
 - **Gel Frog and Paodum:** two Elites with poison projectiles. Gel Frog hops and can replace night-time frogs or slimes; Paodum can replace piglins in the Nether.
 - **New models and animations:** textured bodies, floating and hopping movement, bites, rocket launchers and separate missile, spirit-ball and poison-projectile models.
 - **Evil Masters:** occasional hostile trainers challenge explorers with two Elites followed by a Boss. Defeat three trainers to claim a Quest Master reward.
+- **Portal Master:** travel to the End for nine Eyes of Ender per trip.
 
 ### Website
 
