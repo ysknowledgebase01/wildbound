@@ -13,6 +13,15 @@ Each day has up to three parts:
 
 ## 2026-12-04
 
+### Add-on (v1.587)
+
+- **Terrorjaw:** stays closed-mouthed while idle or crawling, then opens and snaps its jaws shut for a bite.
+- **Crawling:** articulated legs and level paws give Terrorjaw a low four-foot walk that follows its movement speed.
+
+### Website
+
+- Terrorjaw's Mob Index portrait and full-model preview show its closed resting pose.
+
 ### Add-on (v1.586)
 
 - **Cry Ghost:** now replaces 30% of eligible natural zombie spawns. This includes daytime caves and other dark places where zombies naturally spawn, as well as nighttime encounters.
