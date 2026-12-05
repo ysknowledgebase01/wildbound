@@ -13,6 +13,13 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.589)
+
+- **Trait Hub:** a new town shop that sells Trait Crystals for 100 to 300 coins. Hold one and tap your mob to add its trait to the mob's pool.
+- **Hub-only traits:** Boss Hunter, Novice Hunter, Twin Shot, Twin Cast, Executioner, Opener, Trophy Hunter, Bodyguard, Lightning Reflexes and Berserker's Pact.
+- **Twin Shot and Twin Cast:** shots fire twice as many projectiles, and attack moves strike twice, each copy doing a little less. A crystal won't teach them to a mob that can't use them, and isn't used up.
+- **Traits that pass down:** a trait learned from any crystal now passes to every mob mixed from it, and to their mixes, equipped or not.
+
 ### Add-on (v1.588)
 
 - **Tower variety:** eleven themes with distinct mob groups, including Haunt, Order of Arms, Arcane, Iron Works, Wild Pack, Dragon Roost and Storm.
