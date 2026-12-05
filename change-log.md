@@ -11,6 +11,13 @@ Each day has up to three parts:
 
 ---
 
+## 2026-12-05
+
+### Add-on (v1.588)
+
+- **Tower variety:** eleven themes with distinct mob groups, including Haunt, Order of Arms, Arcane, Iron Works, Wild Pack, Dragon Roost and Storm.
+- **Less repetition:** new towers favour themes that are unused or less common among nearby towers.
+
 ## 2026-12-04
 
 ### Add-on (v1.587)
