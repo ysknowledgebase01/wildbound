@@ -11,6 +11,23 @@ Each day has up to three parts:
 
 ---
 
+## 2026-12-04
+
+### Add-on (v1.585)
+
+- **Rocket Creeper:** a high-end Elite with rocket-assisted charges and powerful explosions. It replaces 15% of eligible natural creeper spawns, with a local limit to keep encounters uncommon.
+- **Destroyer:** a Boss with explosive missile attacks, a spinning head launcher and a final explosive charge when badly hurt. Caught Rocket Creepers and Destroyers use repeatable blasts with a health cost instead of an instant self-kill.
+- **Cry Ghost and Zipjaw:** a floating, biting common ghost and a rabbit-hopping Elite. Cry Ghost replaces some zombies; Zipjaw replaces some rabbits.
+- **Terrorjaw and Gatorgeist:** a large, slow-crawling coastal Elite and a Boss that bites and fires spirit balls. Gatorgeist can lead Grave towers and has no wild spawn route.
+- **Wraithwolf:** a floating Boss riding a legless spirit wolf, with bites and spirit-ball attacks. Mix one Fang Guard and one Gatorgeist, both Lv.20 or higher.
+- **Gel Frog and Paodum:** two Elites with poison projectiles. Gel Frog hops and can replace night-time frogs or slimes; Paodum can replace piglins in the Nether.
+- **New models and animations:** textured bodies, floating and hopping movement, bites, rocket launchers and separate missile, spirit-ball and poison-projectile models.
+- **Evil Masters:** occasional hostile trainers challenge explorers with two Elites followed by a Boss. Defeat three trainers to claim a Quest Master reward.
+
+### Website
+
+- The Mob Index includes the new mobs, full-model previews, mix recipes, required parent levels and links from their parents.
+
 ## 2026-11-30
 
 ### Add-on (v1.584)
