@@ -24,6 +24,7 @@ Each day has up to three parts:
 - **New models and animations:** textured bodies, floating and hopping movement, bites, rocket launchers and separate missile, spirit-ball and poison-projectile models.
 - **Evil Masters:** occasional hostile trainers challenge explorers with two Elites followed by a Boss. Defeat three trainers to claim a Quest Master reward.
 - **Portal Master:** travel to the End for nine Eyes of Ender per trip.
+- **Kraken:** Tide Burst adds a close-range attack that strikes foes all around it.
 
 ### Website
 
