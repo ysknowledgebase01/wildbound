@@ -295,6 +295,10 @@
     "type": "Normal",
     "family": "Sheep"
   },
+  "gatorgeist": {
+    "type": "Spirit",
+    "family": "Alligator"
+  },
   "minotaur": {
     "type": "Normal",
     "family": "Minotaur"
@@ -378,6 +382,10 @@
   "lone_hiker": {
     "type": "Wild",
     "family": "Bear"
+  },
+  "terrorjaw": {
+    "type": "Wild",
+    "family": "Alligator"
   },
   "slyfire": {
     "type": "Fire",
@@ -463,6 +471,10 @@
     "type": "Metal",
     "family": "Turtle"
   },
+  "paodum": {
+    "type": "Poison",
+    "family": "Slime"
+  },
   "dragon_squire": {
     "type": "Fire",
     "family": "Knight"
@@ -494,6 +506,10 @@
   "venom_drake": {
     "type": "Poison",
     "family": "Dragon"
+  },
+  "zipjaw": {
+    "type": "Void",
+    "family": "Rabbit"
   },
   "zombie_wolf": {
     "type": "Undead",
@@ -558,6 +574,10 @@
   "void_zombie": {
     "type": "Void",
     "family": "Zombie"
+  },
+  "gel_frog": {
+    "type": "Poison",
+    "family": "Frog"
   },
   "killer_rabbit": {
     "type": "Hunter",
@@ -778,6 +798,10 @@
   "sniffer": {
     "type": "Normal",
     "family": "Sniffer"
+  },
+  "cry_ghost": {
+    "type": "Spirit",
+    "family": "Ghost"
   },
   "zoglin": {
     "type": "Undead",
