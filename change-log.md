@@ -13,6 +13,15 @@ Each day has up to three parts:
 
 ## 2026-12-04
 
+### Add-on (v1.586)
+
+- **Cry Ghost:** now replaces 30% of eligible natural zombie spawns. This includes daytime caves and other dark places where zombies naturally spawn, as well as nighttime encounters.
+- **Terrorjaw:** encounters now look for nearby exposed water, allowing ponds, rivers, lakes and seashores without requiring a coastal biome.
+
+### Website
+
+- The Mob Index shows Cry Ghost's increased replacement rate and Terrorjaw's water-based habitat.
+
 ### Add-on (v1.585)
 
 - **Rocket Creeper:** a high-end Elite with rocket-assisted charges and powerful explosions. It replaces 15% of eligible natural creeper spawns, with a local limit to keep encounters uncommon.
