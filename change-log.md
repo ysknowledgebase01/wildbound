@@ -13,6 +13,10 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.590)
+
+- **Player Fountains:** a Water Fountain you build with a Building Deed now fills a Crystal Vial with Glimmerwater, just like the town Fountain.
+
 ### Add-on (v1.589)
 
 - **Trait Hub:** a new town shop that sells Trait Crystals for 100 to 300 coins. Hold one and tap your mob to add its trait to the mob's pool.
