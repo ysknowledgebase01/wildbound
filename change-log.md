@@ -13,6 +13,21 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.593)
+
+- **Stingray (Elite):** glides low over water and gives enemies a venomous sting. Wild ones stay neutral until attacked or a catch is attempted; caught ones actively fight. Mix Cod, Salmon, Tropical Fish or Pufferfish with a Poison-type ingredient at Lv.5. It replaces 15% of eligible natural cod in area Lv.10 and above.
+- **Storm Cloud (Elite):** flies, fires thunder and damages nearby enemies with a thunder pulse. Mix Breeze + Blaze, both Lv.5. It replaces 15% of eligible natural Nether ghasts, or 15% of outdoor skeletons during rain or thunder in Overworld area Lv.12 and above.
+- **Ninja Cobra (Boss):** slithers, bites and shoots spinning shuriken. Mix Daggerott + Naga, both Lv.12. In area Lv.25 and above, eligible natural Snakeling selections become Ninja Cobras.
+- **Gift Storm (Boss):** fires three separately exploding gift boxes. Mix Storm Cloud + Wither, both Lv.20. It can lead Nether towers from the open roof.
+- **Cosmonaut (Boss):** shoots a large spinning key and uses holy power to heal nearby friendly mobs and players. Wild bosses heal themselves. Mix Key Master + Ghastopus or Key Master + Bamira, both parents Lv.20.
+- **Siren Head and Key Master:** Siren Head teleports closer and strikes with its long hand between sound and goo attacks. Key Master's walk now moves its full body.
+- **Floating mobs:** can rise over one- and two-block ledges instead of getting stuck.
+- **Mixing:** Frost Golem counts as Iron Golem type. King Creeper can also come from Time Ape + Rocket Creeper or Surprise Box + Rocket Creeper, both Lv.20. Ouroboros can also come from Ninja Cobra + Naga, both Lv.30.
+
+### Website
+
+- The Mob Index includes the five new mobs, current recipes, parent links, tiers, level stats, wild encounter conditions and full-model previews.
+
 ### Add-on (v1.592)
 
 - **Shinekey:** a caught Shinekey now fights. It tosses gold keys at enemies from range and bumps them up close.

@@ -279,6 +279,10 @@
     "type": "Metal",
     "family": "Weapon"
   },
+  "cosmonaut": {
+    "type": "Holy",
+    "family": "Humanoid"
+  },
   "siege_ravager": {
     "type": "Normal",
     "family": "Ravager"
@@ -286,6 +290,10 @@
   "whale_shark": {
     "type": "Wild",
     "family": "Shark"
+  },
+  "gift_storm": {
+    "type": "Wither",
+    "family": "Storm"
   },
   "archfiend": {
     "type": "Fire",
@@ -322,6 +330,10 @@
   "unixion": {
     "type": "Storm",
     "family": "Horse"
+  },
+  "ninja_cobra": {
+    "type": "Void",
+    "family": "Snake"
   },
   "frost_elk": {
     "type": "Frost",
@@ -454,6 +466,10 @@
   "wild_lion": {
     "type": "Wild",
     "family": "Lion"
+  },
+  "storm_cloud": {
+    "type": "Storm",
+    "family": "Cloud"
   },
   "key_master": {
     "type": "Magic",
@@ -674,6 +690,10 @@
   "hornet": {
     "type": "Poison",
     "family": "Bee"
+  },
+  "sting_ray": {
+    "type": "Water",
+    "family": "Ray"
   },
   "ember_spider": {
     "type": "Fire",

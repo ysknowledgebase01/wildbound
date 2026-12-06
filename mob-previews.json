@@ -263,5 +263,10 @@
   "surprise_box": "previews/surprise_box.png",
   "time_ape": "previews/time_ape.png",
   "siren_head": "previews/siren_head.png",
-  "key_master": "previews/key_master.png"
+  "key_master": "previews/key_master.png",
+  "sting_ray": "previews/sting_ray.png",
+  "gift_storm": "previews/gift_storm.png",
+  "ninja_cobra": "previews/ninja_cobra.png",
+  "storm_cloud": "previews/storm_cloud.png",
+  "cosmonaut": "previews/cosmonaut.png"
 }
