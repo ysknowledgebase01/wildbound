@@ -11,16 +11,23 @@ Each day has up to three parts:
 
 ---
 
-## 2026-12-05
+## 2026-12-06
 
 ### Add-on (v1.594)
+
+- **Key Master:** now floats in a purple-and-gold hooded robe, with glowing eyes, a chest key and three orbiting keys. Its key volley and teleport use the new model.
+- **Void Siren:** renamed and redesigned with a slender dark body, two complete arms, purple resonators and a glowing core. Existing caught mobs keep their identity and custom names.
+- **Cosmonaut:** now wears a closed astronaut helmet with an opaque visor covering the entire face. Its suit, cape, healing and spinning-key attack are retained.
+- **Rocket Creeper:** can hover down drops. A wild one survives its first blast after spending half its maximum health, then dies on its second blast.
 
 - **Coin economy rebalance:** ores and gems now pay whole coins, and what coins buy is priced to match. The jeweler pays Lapis Lazuli, Copper, Quartz, Iron and Amethyst 2 each; Gold 3; Coal and Redstone 1; Emerald 8; Diamond 25; Netherite Ingot 240; a Block of Gold 12. A diamond stays worth keeping for crafting.
 - **Raid Shard:** the Shop now pays 3 coins, since shards are for mob strength, not coins.
 - **Earning:** Quest Master quests pay 20 / 40 / 80, Bounty Board posters 30 / 50 / 75 / 100, and Evil Master and training rewards are higher. Library prizes pay three times as much. The Wishing Well's coin find is 10.
 - **Mixing:** 100 coins for most mobs, 200 for Legend or King, 300 for Mythic or Overlord, still split evenly between both players.
 - **Prices:** Mercenaries are cheaper (5 / 12 / 25) for newer players. Ender Chest 100, Sanctuary 60, Boss Portal 100 (Legend) and 200 (Mythic), Mob Tonic 10, Revive Potion 40, other potions about double, Blacksmith upgrades double, Elytra 800, Beacon 600. Boutique diamond 40, emerald 12, Netherite Ingot 400. Ember and Nether Balls stay 30 and 60 for 20.
-- **Mob Index:** shop and jeweler price tables, and the Mob Ball counts, are updated.
+- **Mob Index:** the three revised mobs have current portraits and full-model previews. Shop and jeweler price tables and Mob Ball counts are updated.
+
+## 2026-12-05
 
 ### Add-on (v1.593)
 
@@ -29,7 +36,7 @@ Each day has up to three parts:
 - **Ninja Cobra (Boss):** slithers, bites and shoots spinning shuriken. Mix Daggerott + Naga, both Lv.12. In area Lv.25 and above, eligible natural Snakeling selections become Ninja Cobras.
 - **Gift Storm (Boss):** fires three separately exploding gift boxes. Mix Storm Cloud + Wither, both Lv.20. It can lead Nether towers from the open roof.
 - **Cosmonaut (Boss):** shoots a large spinning key and uses holy power to heal nearby friendly mobs and players. Wild bosses heal themselves. Mix Key Master + Ghastopus or Key Master + Bamira, both parents Lv.20.
-- **Siren Head and Key Master:** Siren Head teleports closer and strikes with its long hand between sound and goo attacks. Key Master's walk now moves its full body.
+- **Void Siren and Key Master:** Void Siren teleports closer and strikes with its long hand between sound and goo attacks. Key Master's walk now moves its full body.
 - **Floating mobs:** can rise over one- and two-block ledges instead of getting stuck.
 - **Mixing:** Frost Golem counts as Iron Golem type. King Creeper can also come from Time Ape + Rocket Creeper or Surprise Box + Rocket Creeper, both Lv.20. Ouroboros can also come from Ninja Cobra + Naga, both Lv.30.
 
@@ -40,20 +47,20 @@ Each day has up to three parts:
 ### Add-on (v1.592)
 
 - **Shinekey:** a caught Shinekey now fights. It tosses gold keys at enemies from range and bumps them up close.
-- **New mix recipes:** Shinekey from Golden Pig + Allay (both Lv.10), Siren Head from Enderman + Iron Golem (both Lv.12), Key Master from Enderman + Shinekey (both Lv.5) and Time Ape from Creeper + Panda (both Lv.5).
+- **New mix recipes:** Shinekey from Golden Pig + Allay (both Lv.10), Void Siren from Enderman + Iron Golem (both Lv.12), Key Master from Enderman + Shinekey (both Lv.5) and Time Ape from Creeper + Panda (both Lv.5).
 - **Evil Master:** can no longer be defeated by attacks. It leaves once all three of its mobs are beaten.
 
 ### Website
 
-- The Mob Index shows the new Shinekey, Siren Head, Key Master and Time Ape recipes.
+- The Mob Index shows the new Shinekey, Void Siren, Key Master and Time Ape recipes.
 
 ### Add-on (v1.591)
 
 - **Shinekey:** a floating treasure mob found near exposed gold at night. It glows in darkness and stays neutral until attacked or a capture is attempted. It has no mix recipe.
 - **Surprise Box:** replaces 15% of eligible natural chickens through area Lv.20 and all eligible chickens above Lv.20. It bounces, pecks enemies and explodes at 10% health. Mix Chicken + Creeper, both Lv.5 or higher.
 - **Time Ape:** replaces 30% of eligible natural creepers in area Lv.20 and above. It spins to attack surrounding enemies and explodes at 10% health.
-- **Siren Head:** replaces 50% of eligible natural Endermen in area Lv.12 and above. Its spinning head releases a surrounding sound attack, and its goo poisons enemies.
-- **Key Master:** replaces 50% of eligible natural Endermen at night in area Lv.20 and above. It throws three damaging keys and teleports during combat. In these areas at night, Enderman replacements split evenly between Siren Head and Key Master.
+- **Void Siren:** replaces 50% of eligible natural Endermen in area Lv.12 and above. Its spinning head releases a surrounding sound attack, and its goo poisons enemies.
+- **Key Master:** replaces 50% of eligible natural Endermen at night in area Lv.20 and above. It throws three damaging keys and teleports during combat. In these areas at night, Enderman replacements split evenly between Void Siren and Key Master.
 
 ### Website
 
