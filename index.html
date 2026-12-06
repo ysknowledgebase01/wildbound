@@ -274,7 +274,7 @@ table.price .pi img { width: 16px; height: 16px; image-rendering: pixelated; dis
     <p class="lede">The town's shops and helpers: what each one buys, sells or does, and for how many coins. Search an item to see every place that buys or sells it.</p>
     <div class="coin-facts">
       <div class="coin-box"><h3>Your wallet</h3><p>Holds up to <b>9999 coins</b>. With a full wallet the shops won't buy from you, and coins from bounties past 9999 are lost, so spend some first. Collect quests once you have room.</p></div>
-      <div class="coin-box"><h3>Earning coins</h3><p>Sell finds at the Shop or the Fisherman, and gems and ores to the jeweler at the Boutique. Finish Quest Master quests (6-25 coins). Beat Bounty Board bosses (10-25). Plain wild mobs drop trade goods to sell.</p></div>
+      <div class="coin-box"><h3>Earning coins</h3><p>Sell finds at the Shop or the Fisherman, and gems and ores to the jeweler at the Boutique. Finish Quest Master quests (20-80 coins). Beat Bounty Board bosses (30-100). Plain wild mobs drop trade goods to sell.</p></div>
       <div class="coin-box"><h3>Daily deals</h3><p>Every day one trade good pays double at the Shop, one Shop item is 20% off, and the Fisherman pays double for one fish.</p></div>
     </div>
     <div class="filters" role="search">
@@ -633,7 +633,7 @@ const ITEMS = [
     id: "raid_shard", name: "Raid Shard", cat: "power", icon: "raid_shard", kind: "Material",
     does: "The main reward of the raid side of the game, and what most upgrades cost.",
     get: ["Beat or catch a Raid Boss: 1–2 for each player who landed a hit.", "Beat an Ender Raid King: 2 for each player who landed a hit, plus an Ender Core.", "A Mob Tower or Base treasure chest: 1–2.", "A Nether Tower treasure chest: 2–3.", "An End stronghold treasure chest: 3–4.", "Sometimes from beating a treasure mob (Chrome Slime)."],
-    usedFor: ["Raid Bar: 4 in a square. Bars give your mobs a +.", "Awakening Crystal: 4 Raid Bars around a Diamond. Lets a mob go past Lv.20.", "Ender Raid Monolith: 4, with a Raid Monolith and 4 Eyes of Ender.", "Blacksmith: 2 to upgrade gear into netherite.", "The Shop pays 15 coins each."],
+    usedFor: ["Raid Bar: 4 in a square. Bars give your mobs a +.", "Awakening Crystal: 4 Raid Bars around a Diamond. Lets a mob go past Lv.20.", "Ender Raid Monolith: 4, with a Raid Monolith and 4 Eyes of Ender.", "Blacksmith: 2 to upgrade gear into netherite.", "The Shop pays 3 coins each."],
     links: ["raid_bar", "awakening_crystal", "ender_monolith", "raid_monolith"],
     aka: "shard currency upgrade refine",
   },
@@ -777,9 +777,9 @@ const ITEMS = [
   {"id": "trade_goods", "name": "Trade Goods", "cat": "shop", "icon": ["monster_fang", "bone_charm", "silk_bundle", "spark_powder", "night_feather"], "kind": "Material (5 kinds)", "does": "What plain wild mobs drop for you to sell. Beat one and there's a 1 in 4 chance it drops its trade good. An elite always drops 1-2.", "get": ["Monster Fang: from Zombie, Husk, Drowned, Zombie Villager. The Shop pays 1 coin.", "Bone Charm: from Skeleton, Stray, Bogged. The Shop pays 1 coin.", "Silk Bundle: from Spider, Cave Spider. The Shop pays 2 coins.", "Spark Powder: from Creeper. The Shop pays 2 coins.", "Night Feather: from Phantom. The Shop pays 3 coins."], "usedFor": ["Selling at the Shop (one of them pays double each day).", "Blacksmith: 4 (any kind) to upgrade into diamond.", "Quest Master requests."], "notes": ["Up to 60 an hour each. Mobs from spawn eggs drop nothing."], "links": ["raid_shard"], "aka": "trade goods fang monster bone charm silk bundle spark powder night feather sell coins"},
   {"id": "meals", "name": "Cook's Meals", "cat": "shop", "icon": ["hunters_stew", "miners_pie", "explorers_wrap", "sea_soup", "night_owl_snack", "golden_feast"], "kind": "Food (6 kinds)", "does": "Food the Cook makes from your ingredients. Each fills you up and gives a buff that lasts longer than a potion's.", "get": ["The Cook: bring the ingredients and the fee (see the Shop tab)."], "usedFor": ["Hunter's Stew: Strength I for 5 min.", "Miner's Pie: Haste I for 8 min.", "Explorer's Wrap: Speed I for 8 min.", "Sea Soup: Water Breathing for 8 min.", "Night Owl Snack: Night Vision for 8 min.", "Golden Feast: Regeneration I for 1 min + extra hearts for 2 min."], "aka": "meal food cook stew pie wrap soup snack feast buff"},
   {"id": "waypoint_stone", "name": "Waypoint Stone", "cat": "travel", "icon": "waypoint_stone", "kind": "Block", "does": "The glowing stone inside every windmill. Tap it and press Save as waypoint to travel back to that windmill later, from any windmill or your Walkie Talkie.", "get": ["Found inside town windmills. It can't be taken."], "links": ["walkie_talkie"], "aka": "waypoint windmill travel teleport"},
-  {"id": "crystal_vial", "name": "Crystal Vial & Glimmerwater", "cat": "catch", "icon": ["crystal_vial", "glimmerwater"], "kind": "Item", "does": "An empty glass vial. Hold it at a town Fountain and it fills with sparkling Glimmerwater. Hold the Glimmerwater to give it to one of your mobs: a fainted mob wakes up at half health, and a hurt one heals by half its health. The vial is then empty again, ready to refill.", "get": ["Potion Store: 10 coins. Refilling at a Fountain is free."], "notes": ["It doesn't stack: every spare you carry takes its own bag slot.", "If more than one mob needs it, you pick which. Or hold it and tap your mob that's out.", "Can't be used inside a minigame."], "links": ["revive_potion", "mob_tonic", "caught_ball"], "aka": "bottle water fountain revive heal fainted potion glimmer"},
-  {"id": "revive_potion", "name": "Revive Potion", "cat": "catch", "icon": "revive_potion", "kind": "Item", "does": "Brings one of your mobs back to full health, even a fainted one. Hold it to use it, or hold it and tap your mob that's out. Used up.", "get": ["Potion Store: 20 coins."], "notes": ["Stacks up to 16.", "Can't be used inside a minigame."], "links": ["crystal_vial", "mob_tonic", "caught_ball"], "aka": "revive heal fainted potion full"},
-  {"id": "mob_tonic", "name": "Mob Tonic", "cat": "catch", "icon": "mob_tonic", "kind": "Item", "does": "Heals a hurt mob by half its health. It can't wake a fainted mob - use Glimmerwater or a Revive Potion for that. Hold it to use it, or hold it and tap your mob that's out. Used up.", "get": ["Potion Store: 5 coins."], "notes": ["Stacks up to 16.", "Can't be used inside a minigame."], "links": ["crystal_vial", "revive_potion", "caught_ball"], "aka": "heal tonic potion hurt"},
+  {"id": "crystal_vial", "name": "Crystal Vial & Glimmerwater", "cat": "catch", "icon": ["crystal_vial", "glimmerwater"], "kind": "Item", "does": "An empty glass vial. Hold it at a town Fountain and it fills with sparkling Glimmerwater. Hold the Glimmerwater to give it to one of your mobs: a fainted mob wakes up at half health, and a hurt one heals by half its health. The vial is then empty again, ready to refill.", "get": ["Potion Store: 15 coins. Refilling at a Fountain is free."], "notes": ["It doesn't stack: every spare you carry takes its own bag slot.", "If more than one mob needs it, you pick which. Or hold it and tap your mob that's out.", "Can't be used inside a minigame."], "links": ["revive_potion", "mob_tonic", "caught_ball"], "aka": "bottle water fountain revive heal fainted potion glimmer"},
+  {"id": "revive_potion", "name": "Revive Potion", "cat": "catch", "icon": "revive_potion", "kind": "Item", "does": "Brings one of your mobs back to full health, even a fainted one. Hold it to use it, or hold it and tap your mob that's out. Used up.", "get": ["Potion Store: 40 coins."], "notes": ["Stacks up to 16.", "Can't be used inside a minigame."], "links": ["crystal_vial", "mob_tonic", "caught_ball"], "aka": "revive heal fainted potion full"},
+  {"id": "mob_tonic", "name": "Mob Tonic", "cat": "catch", "icon": "mob_tonic", "kind": "Item", "does": "Heals a hurt mob by half its health. It can't wake a fainted mob - use Glimmerwater or a Revive Potion for that. Hold it to use it, or hold it and tap your mob that's out. Used up.", "get": ["Potion Store: 10 coins."], "notes": ["Stacks up to 16.", "Can't be used inside a minigame."], "links": ["crystal_vial", "revive_potion", "caught_ball"], "aka": "heal tonic potion hurt"},
 ];
 const CAT = Object.fromEntries(ITEM_CATS);
 const BY_ID = Object.fromEntries(ITEMS.map((i) => [i.id, i]));
@@ -918,7 +918,7 @@ const PLACES = [
      ],
      [
       "Raid Shard",
-      "15 coins each"
+      "3 coins each"
      ],
      [
       "Magma Cream",
@@ -1336,59 +1336,59 @@ const PLACES = [
     "rows": [
      [
       "Diamond",
-      "20 coins each"
+      "25 coins each"
      ],
      [
       "Emerald",
-      "6 coins each"
+      "8 coins each"
      ],
      [
       "Ancient Debris",
-      "40 coins each"
+      "60 coins each"
      ],
      [
       "Netherite Scrap",
-      "40 coins each"
+      "60 coins each"
      ],
      [
       "Netherite Ingot",
-      "160 coins each"
+      "240 coins each"
      ],
      [
       "Block of Gold",
-      "4 coins each"
+      "12 coins each"
      ],
      [
       "Gold Ingot or Raw Gold",
-      "1 coin for 2"
+      "3 coins each"
      ],
      [
       "Iron Ingot or Raw Iron",
-      "1 coin for 4"
+      "2 coins each"
      ],
      [
       "Amethyst Shard",
-      "1 coin for 4"
+      "2 coins each"
      ],
      [
       "Copper Ingot or Raw Copper",
-      "1 coin for 8"
+      "2 coins each"
      ],
      [
       "Lapis Lazuli",
-      "1 coin for 8"
+      "2 coins each"
      ],
      [
       "Nether Quartz",
-      "1 coin for 8"
+      "2 coins each"
      ],
      [
       "Redstone Dust",
-      "1 coin for 16"
+      "1 coin each"
      ],
      [
       "Coal",
-      "1 coin for 16"
+      "1 coin each"
      ]
     ],
     "icons": [
@@ -1417,15 +1417,15 @@ const PLACES = [
     "rows": [
      [
       "Diamond",
-      "30 coins"
+      "40 coins"
      ],
      [
       "Emerald",
-      "10 coins"
+      "12 coins"
      ],
      [
       "Netherite Ingot",
-      "200 coins"
+      "400 coins"
      ],
      [
       "Enchanted Golden Apple",
@@ -1458,7 +1458,7 @@ const PLACES = [
     "rows": [
      [
       "Elytra (wings!)",
-      "400 coins"
+      "800 coins"
      ],
      [
       "Firework Rockets ×16",
@@ -1488,11 +1488,11 @@ const PLACES = [
     ],
     "rows": [
      [
-      "Ember Ball ×5",
+      "Ember Ball ×20",
       "30 coins"
      ],
      [
-      "Nether Ball ×5",
+      "Nether Ball ×20",
       "60 coins"
      ]
     ],
@@ -1510,11 +1510,11 @@ const PLACES = [
     "rows": [
      [
       "Beacon",
-      "300 coins"
+      "600 coins"
      ],
      [
       "Ender Chest",
-      "60 coins"
+      "100 coins"
      ]
     ],
     "icons": [
@@ -2013,17 +2013,17 @@ const PLACES = [
     "rows": [
      [
       "Mob Tonic",
-      "5 coins",
+      "10 coins",
       "Hurt mob: +half its health. Can't wake a fainted mob."
      ],
      [
       "Crystal Vial",
-      "10 coins",
+      "15 coins",
       "Fill it at a town Fountain for Glimmerwater: wakes a fainted mob at half health. Refill free."
      ],
      [
       "Revive Potion",
-      "20 coins",
+      "40 coins",
       "Full health, even for a fainted mob."
      ]
     ],
@@ -2042,27 +2042,27 @@ const PLACES = [
     "rows": [
      [
       "Healing Potion",
-      "8 coins"
+      "15 coins"
      ],
      [
       "Regeneration Potion",
-      "10 coins"
+      "20 coins"
      ],
      [
       "Swiftness Potion",
-      "5 coins"
+      "10 coins"
      ],
      [
       "Night Vision Potion",
-      "5 coins"
+      "10 coins"
      ],
      [
       "Water Breathing Potion",
-      "5 coins"
+      "10 coins"
      ],
      [
       "Fire Resistance Potion",
-      "8 coins"
+      "15 coins"
      ]
     ],
     "icons": [
@@ -2165,27 +2165,27 @@ const PLACES = [
     "rows": [
      [
       "Stone",
-      "3 coins"
+      "6 coins"
      ],
      [
       "Copper",
-      "5 coins"
-     ],
-     [
-      "Chainmail",
-      "8 coins"
-     ],
-     [
-      "Iron",
       "10 coins"
      ],
      [
+      "Chainmail",
+      "16 coins"
+     ],
+     [
+      "Iron",
+      "20 coins"
+     ],
+     [
       "Diamond",
-      "25 coins + 4 trade goods (any kind)"
+      "50 coins + 4 trade goods (any kind)"
      ],
      [
       "Netherite",
-      "40 coins + 2 Raid Shards"
+      "80 coins + 2 Raid Shards"
      ]
     ]
    }
@@ -2258,7 +2258,7 @@ const PLACES = [
   "keeper": "Mob Trainer",
   "group": "service",
   "icon": "textures/items/mob_ball",
-  "does": "Leave up to 3 caught mobs here to train while you're busy. You can also send a mob to the Sanctuary for 30 coins: put it in the Sanctuary Box (the barrel in the front fence), and it leaves for good. One trait you pick stays in a crystal, which waits in the same box for you to take, use or trade. The boxes along the sides are Mob Chests (pages 1-9). Crouch + tap one to pick which page you see.",
+  "does": "Leave up to 3 caught mobs here to train while you're busy. You can also send a mob to the Sanctuary for 60 coins: put it in the Sanctuary Box (the barrel in the front fence), and it leaves for good. One trait you pick stays in a crystal, which waits in the same box for you to take, use or trade. The boxes along the sides are Mob Chests (pages 1-9). Crouch + tap one to pick which page you see.",
   "tables": [
    {
     "title": "Training",
@@ -2308,18 +2308,18 @@ const PLACES = [
     "rows": [
      [
       "Most mobs",
-      "30 coins",
-      "15 coins"
+      "100 coins",
+      "50 coins"
      ],
      [
       "Legend or King",
-      "60 coins",
-      "30 coins"
+      "200 coins",
+      "100 coins"
      ],
      [
       "Mythic or Overlord",
-      "80 coins",
-      "40 coins"
+      "300 coins",
+      "150 coins"
      ]
     ]
    }
@@ -2351,17 +2351,17 @@ const PLACES = [
     "rows": [
      [
       "Rookie",
-      "12 coins",
+      "5 coins",
       "20 min of play"
      ],
      [
       "Veteran",
-      "30 coins",
+      "12 coins",
       "35 min of play"
      ],
      [
       "Elite",
-      "60 coins",
+      "25 coins",
       "60 min of play"
      ]
     ],
@@ -2396,17 +2396,17 @@ const PLACES = [
     "rows": [
      [
       "Easy: beat 20 of one mob",
-      "6 coins",
+      "20 coins",
       ""
      ],
      [
       "Medium: a named hunt, or clear 3 towers or bases",
-      "12 coins",
+      "40 coins",
       "Potions, food or Mob Balls"
      ],
      [
       "Hard: bosses or wild Elites",
-      "25 coins",
+      "80 coins",
       "6 Nether or Ember Balls"
      ]
     ]
@@ -2433,25 +2433,25 @@ const PLACES = [
      [
       "Easy",
       "Lv.15",
-      "10 coins",
+      "30 coins",
       "20% of a level"
      ],
      [
       "Medium",
       "Lv.25",
-      "15 coins",
+      "50 coins",
       "30% of a level"
      ],
      [
       "Hard",
       "Lv.35",
-      "20 coins",
+      "75 coins",
       "40% of a level"
      ],
      [
       "Very Hard",
       "Lv.50",
-      "25 coins",
+      "100 coins",
       "50% of a level"
      ]
     ]
@@ -2482,12 +2482,12 @@ const PLACES = [
     "rows": [
      [
       "Legend",
-      "60 coins",
+      "100 coins",
       "Lv.70"
      ],
      [
       "Mythic",
-      "120 coins",
+      "200 coins",
       "Lv.90"
      ]
     ]
@@ -2572,7 +2572,7 @@ const PLACES = [
     ],
     "rows": [
      [
-      "3 coins",
+      "10 coins",
       "40%"
      ],
      [
