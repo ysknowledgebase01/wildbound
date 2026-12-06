@@ -407,6 +407,10 @@
     "type": "Wild",
     "family": "Bear"
   },
+  "siren_head": {
+    "type": "Poison",
+    "family": "Construct"
+  },
   "ember_bear": {
     "type": "Fire",
     "family": "Polar Bear"
@@ -451,6 +455,10 @@
     "type": "Wild",
     "family": "Lion"
   },
+  "key_master": {
+    "type": "Magic",
+    "family": "Humanoid"
+  },
   "wyvern": {
     "type": "Fire",
     "family": "Dragon"
@@ -458,6 +466,10 @@
   "shardion": {
     "type": "Poison",
     "family": "Scorpion"
+  },
+  "time_ape": {
+    "type": "Blast",
+    "family": "Monkey"
   },
   "dire_wolf": {
     "type": "Wild",
@@ -707,6 +719,10 @@
     "type": "Wild",
     "family": "Lion"
   },
+  "surprise_box": {
+    "type": "Blast",
+    "family": "Chicken"
+  },
   "snakeling": {
     "type": "Poison",
     "family": "Snake"
@@ -714,6 +730,10 @@
   "golden_pig": {
     "type": "Metal",
     "family": "Pig"
+  },
+  "shinekey": {
+    "type": "Light",
+    "family": "Key"
   },
   "chrome_slime": {
     "type": "Metal",

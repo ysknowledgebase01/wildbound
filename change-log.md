@@ -13,6 +13,18 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.591)
+
+- **Shinekey:** a floating treasure mob found near exposed gold at night. It glows in darkness and stays neutral until attacked or a capture is attempted. It has no mix recipe.
+- **Surprise Box:** replaces 15% of eligible natural chickens through area Lv.20 and all eligible chickens above Lv.20. It bounces, pecks enemies and explodes at 10% health. Mix Chicken + Creeper, both Lv.5 or higher.
+- **Time Ape:** replaces 30% of eligible natural creepers in area Lv.20 and above. It spins to attack surrounding enemies and explodes at 10% health.
+- **Siren Head:** replaces 50% of eligible natural Endermen in area Lv.12 and above. Its spinning head releases a surrounding sound attack, and its goo poisons enemies.
+- **Key Master:** replaces 50% of eligible natural Endermen at night in area Lv.20 and above. It throws three damaging keys and teleports during combat. In these areas at night, Enderman replacements split evenly between Siren Head and Key Master.
+
+### Website
+
+- The Mob Index includes these five mobs, their full-model previews, portraits, level stats and spawn conditions, plus the Surprise Box recipe and parent links.
+
 ### Add-on (v1.590)
 
 - **Player Fountains:** a Water Fountain you build with a Building Deed now fills a Crystal Vial with Glimmerwater, just like the town Fountain.
