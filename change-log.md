@@ -13,6 +13,16 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.592)
+
+- **Shinekey:** a caught Shinekey now fights. It tosses gold keys at enemies from range and bumps them up close.
+- **New mix recipes:** Shinekey from Golden Pig + Allay (both Lv.10), Siren Head from Enderman + Iron Golem (both Lv.12), Key Master from Enderman + Shinekey (both Lv.5) and Time Ape from Creeper + Panda (both Lv.5).
+- **Evil Master:** can no longer be defeated by attacks. It leaves once all three of its mobs are beaten.
+
+### Website
+
+- The Mob Index shows the new Shinekey, Siren Head, Key Master and Time Ape recipes.
+
 ### Add-on (v1.591)
 
 - **Shinekey:** a floating treasure mob found near exposed gold at night. It glows in darkness and stays neutral until attacked or a capture is attempted. It has no mix recipe.
