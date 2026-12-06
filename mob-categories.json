@@ -847,6 +847,10 @@
     "type": "Spirit",
     "family": "Ghost"
   },
+  "boot_monster": {
+    "type": "Normal",
+    "family": "Squid"
+  },
   "zoglin": {
     "type": "Undead",
     "family": "Hoglin"
