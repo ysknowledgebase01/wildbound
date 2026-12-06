@@ -15,7 +15,7 @@ Each day has up to three parts:
 
 ### Add-on (v1.594)
 
-- **Coin economy rebalance:** ores and gems now pay whole coins, and what coins buy is priced to match. The jeweler pays Lapis Lazuli, Copper, Quartz 2 each; Iron and Amethyst 2; Gold 3; Coal and Redstone 1; Emerald 8; Diamond 25; Netherite Ingot 240; a Block of Gold 12. A diamond stays worth keeping for crafting.
+- **Coin economy rebalance:** ores and gems now pay whole coins, and what coins buy is priced to match. The jeweler pays Lapis Lazuli, Copper, Quartz, Iron and Amethyst 2 each; Gold 3; Coal and Redstone 1; Emerald 8; Diamond 25; Netherite Ingot 240; a Block of Gold 12. A diamond stays worth keeping for crafting.
 - **Raid Shard:** the Shop now pays 3 coins, since shards are for mob strength, not coins.
 - **Earning:** Quest Master quests pay 20 / 40 / 80, Bounty Board posters 30 / 50 / 75 / 100, and Evil Master and training rewards are higher. Library prizes pay three times as much. The Wishing Well's coin find is 10.
 - **Mixing:** 100 coins for most mobs, 200 for Legend or King, 300 for Mythic or Overlord, still split evenly between both players.
