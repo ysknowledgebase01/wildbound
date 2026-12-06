@@ -13,6 +13,15 @@ Each day has up to three parts:
 
 ## 2026-12-05
 
+### Add-on (v1.594)
+
+- **Coin economy rebalance:** ores and gems now pay whole coins, and what coins buy is priced to match. The jeweler pays Lapis Lazuli, Copper, Quartz 2 each; Iron and Amethyst 2; Gold 3; Coal and Redstone 1; Emerald 8; Diamond 25; Netherite Ingot 240; a Block of Gold 12. A diamond stays worth keeping for crafting.
+- **Raid Shard:** the Shop now pays 3 coins, since shards are for mob strength, not coins.
+- **Earning:** Quest Master quests pay 20 / 40 / 80, Bounty Board posters 30 / 50 / 75 / 100, and Evil Master and training rewards are higher. Library prizes pay three times as much. The Wishing Well's coin find is 10.
+- **Mixing:** 100 coins for most mobs, 200 for Legend or King, 300 for Mythic or Overlord, still split evenly between both players.
+- **Prices:** Mercenaries are cheaper (5 / 12 / 25) for newer players. Ender Chest 100, Sanctuary 60, Boss Portal 100 (Legend) and 200 (Mythic), Mob Tonic 10, Revive Potion 40, other potions about double, Blacksmith upgrades double, Elytra 800, Beacon 600. Boutique diamond 40, emerald 12, Netherite Ingot 400. Ember and Nether Balls stay 30 and 60 for 20.
+- **Mob Index:** shop and jeweler price tables, and the Mob Ball counts, are updated.
+
 ### Add-on (v1.593)
 
 - **Stingray (Elite):** glides low over water and gives enemies a venomous sting. Wild ones stay neutral until attacked or a catch is attempted; caught ones actively fight. Mix Cod, Salmon, Tropical Fish or Pufferfish with a Poison-type ingredient at Lv.5. It replaces 15% of eligible natural cod in area Lv.10 and above.
