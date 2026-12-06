@@ -269,5 +269,13 @@
   "ninja_cobra": "previews/ninja_cobra.png",
   "storm_cloud": "previews/storm_cloud.png",
   "cosmonaut": "previews/cosmonaut.png",
-  "boot_monster": "previews/boot_monster.png"
+  "boot_monster": "previews/boot_monster.png",
+  "spirit_ghost": "previews/spirit_ghost.png",
+  "mr_strong_snow": "previews/mr_strong_snow.png",
+  "sand_serpent": "previews/sand_serpent.png",
+  "star_floater": "previews/star_floater.png",
+  "firehand_brute": "previews/firehand_brute.png",
+  "lightning_charger": "previews/lightning_charger.png",
+  "capy_pd": "previews/capy_pd.png",
+  "mr_strong_stone": "previews/mr_strong_stone.png"
 }

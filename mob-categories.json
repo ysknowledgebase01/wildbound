@@ -327,9 +327,21 @@
     "type": "Normal",
     "family": "Dragon"
   },
+  "firehand_brute": {
+    "type": "Fire",
+    "family": "Spirit"
+  },
+  "mr_strong_stone": {
+    "type": "Normal",
+    "family": "Golem"
+  },
   "unixion": {
     "type": "Storm",
     "family": "Horse"
+  },
+  "sand_serpent": {
+    "type": "Earth",
+    "family": "Snake"
   },
   "ninja_cobra": {
     "type": "Void",
@@ -350,6 +362,10 @@
   "naga": {
     "type": "Poison",
     "family": "Snake"
+  },
+  "mr_strong_snow": {
+    "type": "Frost",
+    "family": "Golem"
   },
   "endseeker": {
     "type": "Void",
@@ -451,9 +467,17 @@
     "type": "Storm",
     "family": "Golem"
   },
+  "lightning_charger": {
+    "type": "Storm",
+    "family": "Mecha"
+  },
   "troloc": {
     "type": "Metal",
     "family": "Mecha"
+  },
+  "capy_pd": {
+    "type": "Metal",
+    "family": "Capybara"
   },
   "gilded_hoglin": {
     "type": "Metal",
@@ -538,6 +562,10 @@
   "venom_drake": {
     "type": "Poison",
     "family": "Dragon"
+  },
+  "spirit_ghost": {
+    "type": "Spirit",
+    "family": "Ghost"
   },
   "zipjaw": {
     "type": "Void",
@@ -838,6 +866,10 @@
   "hoglin": {
     "type": "Normal",
     "family": "Hoglin"
+  },
+  "star_floater": {
+    "type": "Holy",
+    "family": "Spirit"
   },
   "sniffer": {
     "type": "Normal",
