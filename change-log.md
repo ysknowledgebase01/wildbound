@@ -13,6 +13,10 @@ Each day has up to three parts:
 
 ## 2026-12-06
 
+### Add-on (v1.596)
+
+- **Biome trips:** the Portal Master can send you to a desert, savanna, jungle, bamboo jungle, swamp, mangrove swamp, dark forest, mushroom island or snowy plains for 30 coins. To come back, use your Walkie Talkie: Teleport, then Back to the Portal Master. Each trip gives one return.
+
 ### Add-on (v1.595)
 
 - **Sand Ameba (Elite):** a floating sand blob with slowly wiggling tentacles. It slaps enemies and engulfs those around it in slowing sand. Found underground in the Overworld, where a bat or farm animal appears near sand; placing sand underground can also draw one out. It has no mix recipe.
