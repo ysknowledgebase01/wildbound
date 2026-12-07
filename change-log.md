@@ -11,7 +11,9 @@ Each day has up to three parts:
 
 ---
 
-## Unreleased draft (2026-12-07)
+## 2026-12-07
+
+### Add-on (v1.597)
 
 - Earth Eater (Mythic): mix Arch Warden + Elder Dragon, both Lv.40. Heavy walking,
   head-projectile bursts and a surrounding impact attack. No wild encounters.
@@ -21,7 +23,11 @@ Each day has up to three parts:
   Lv.5. Mix Spore Maw + Shardion, both Lv.12, for Gemstalker. Existing four-Shardion
   recipe remains. Area Lv.15+:15% hostile replacements;50% in mushroom biomes,
   including mooshrooms.
-- Mob Index draft includes full-model previews, recipes and ingredient links.
+- Sand Serpent is now1.8 times its previous visual size.
+
+### Website
+
+- Mob Index includes full-model previews, recipes and ingredient links for the three new mobs.
 
 ## 2026-12-06
 
