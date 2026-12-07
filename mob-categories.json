@@ -523,6 +523,10 @@
     "type": "Metal",
     "family": "Mecha"
   },
+  "cubine": {
+    "type": "Void",
+    "family": "Humanoid"
+  },
   "iron_turtle": {
     "type": "Metal",
     "family": "Turtle"
@@ -570,6 +574,10 @@
   "zipjaw": {
     "type": "Void",
     "family": "Rabbit"
+  },
+  "lava_snake": {
+    "type": "Fire",
+    "family": "Snake"
   },
   "zombie_wolf": {
     "type": "Undead",
@@ -766,6 +774,10 @@
   "lion_cub": {
     "type": "Wild",
     "family": "Lion"
+  },
+  "sand_ameba": {
+    "type": "Earth",
+    "family": "Slime"
   },
   "surprise_box": {
     "type": "Blast",

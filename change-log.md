@@ -13,6 +13,27 @@ Each day has up to three parts:
 
 ## 2026-12-06
 
+### Add-on (v1.595)
+
+- **Sand Ameba (Elite):** a floating sand blob with slowly wiggling tentacles. It slaps enemies and engulfs those around it in slowing sand. Found underground in the Overworld, where a bat or farm animal appears near sand; placing sand underground can also draw one out. It has no mix recipe.
+- **Cubine (Elite):** a lanky spaceman with a pink cube helmet that throws gel cubes, which splash and slow. Mix Enderman + Magma Cube or Enderman + Slime, both Lv.5.
+- **Lava Snake (Elite):** bites and spits lava balls, both of which burn. Fire does not hurt it. Mix Magma Cube + Snakeling, both Lv.5. Also found in the Nether and in caves near lava.
+- **Boot Monster (Common):** a walking boot creature with a forward kick. It shares the Cry Ghost's night and cave encounter, and counts as a Squid in mixes. It has no mix recipe.
+- **Eight more new mobs**, each with its own moves. Mix them, with both parents at the level shown:
+  - Spirit Ghost: Cry Ghost + Cry Ghost (Lv.5)
+  - Star Floater: Shinekey + Primogem (Lv.5)
+  - Flame Brute: Magma Cube + Spirit Ghost (Lv.5)
+  - Capy Baller: Bamira + Piglin Brute (Lv.5)
+  - Snowy Strong: Snow Golem + Frost Golem (Lv.12; at Lv.30 the same pair makes Noman)
+  - Strong Stone: Iron Golem + Snowy Strong (Lv.12)
+  - Lightning Charger: Storm Cloud + Crab Guard (Lv.12)
+  - Sand Serpent: Sand Ameba + Snakeling (Lv.5)
+- **Wild Sand Serpent:** in Overworld areas of Lv.20 and higher it takes 15% of wild snake encounters, and 60% at height 0 or below.
+
+### Website
+
+- The Mob Index includes the new mobs, their recipes, wild encounters, stats and full-model previews.
+
 ### Add-on (v1.594)
 
 - **Key Master:** now floats in a purple-and-gold hooded robe, with glowing eyes, a chest key and three orbiting keys. Its key volley and teleport use the new model.
