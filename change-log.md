@@ -11,6 +11,18 @@ Each day has up to three parts:
 
 ---
 
+## Unreleased draft (2026-12-07)
+
+- Earth Eater (Mythic): mix Arch Warden + Elder Dragon, both Lv.40. Heavy walking,
+  head-projectile bursts and a surrounding impact attack. No wild encounters.
+- Gorilla (Boss): aggressive jungle animal replacement,80%, with one wild Gorilla
+  within128 blocks. Slams, leaps and climbs. Its egg now has a Gorilla face.
+- Spore Maw (Elite): poison spores and close bites. Mix Paodum + Toxic Slime, both
+  Lv.5. Mix Spore Maw + Shardion, both Lv.12, for Gemstalker. Existing four-Shardion
+  recipe remains. Area Lv.15+:15% hostile replacements;50% in mushroom biomes,
+  including mooshrooms.
+- Mob Index draft includes full-model previews, recipes and ingredient links.
+
 ## 2026-12-06
 
 ### Add-on (v1.596)

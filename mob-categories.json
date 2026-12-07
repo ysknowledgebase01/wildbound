@@ -23,6 +23,10 @@
     "type": "Divine",
     "family": "Dragon"
   },
+  "earth_eater": {
+    "type": "Earth",
+    "family": "Dragon"
+  },
   "goliath": {
     "type": "Omen",
     "family": "Warden"
@@ -267,6 +271,10 @@
     "type": "Wild",
     "family": "Bear"
   },
+  "gorilla": {
+    "type": "Normal",
+    "family": "Ape"
+  },
   "destroyer": {
     "type": "Metal",
     "family": "Creeper"
@@ -430,6 +438,10 @@
   "zombie_shark": {
     "type": "Undead",
     "family": "Shark"
+  },
+  "spore_maw": {
+    "type": "Poison",
+    "family": "Mushroom"
   },
   "grizzly": {
     "type": "Wild",
