@@ -13,6 +13,24 @@ Each day has up to three parts:
 
 ## 2026-12-07
 
+### Add-on (v1.598)
+
+- **Wild mobs change as you travel.** The world now has four bands by area level: Home (Lv.1-9, no bosses), Frontier (Lv.10-19), Wilds (Lv.20-34) and Far (Lv.35 and out). Each kind has an area level it starts at, so going farther brings new kinds instead of only stronger ones.
+- **Fair shares:** when several kinds can take a mob's place, they now share one roll and all shrink together to fit the band, and at least half of every mob stays itself. Chickens past Lv.20 are no longer all Surprise Boxes, Endermen at night are no longer all Void Sirens and Key Masters (Endseeker and Soulreaper turn up again), and Snakelings past Lv.25 are no longer all Ninja Cobras.
+- **New wild encounters:** Star Floater at night under the open sky from area Lv.10, Bomber Zombie and Void Skeleton from Lv.20, and rarely Death Knight and Destroyer from Lv.35.
+- **Wild bosses** come 5 levels below the area (Lv.25 bosses in a Lv.30 area). Older boss replacements such as Endseeker, Frost Golem, Siege Ravager and Gorilla now wait for their band instead of appearing near spawn. Far-out boss promotions start at area Lv.35.
+- **Mixing:**
+  - Flame Brute: 3 Magma Cubes + 1 Spirit Ghost, all Lv.5, together in one grid.
+  - Sand Serpent: 3 Snakelings + 1 Sand Ameba, all Lv.5, together in one grid.
+  - Rocket Creeper: Bomber Zombie + Creeper, both Lv.12.
+  - Howl of Echo: Wraithwolf + Fang Guard, both Lv.40.
+- **Tiers:** Destroyer is now a Legend with stronger stats and its own trait, Demolition Core. Cockatrice is now a Legend. Star Floater is now an Elite with stronger stats.
+- **Stronger mix results,** so a mix never comes out weaker than what went in: King Creeper, Creeper Overlord, Necrofire, Dragon Knight, Gold Golem, Anglerfish and Ouroboros.
+
+### Website
+
+- Mob Index: the new recipes, tiers and wild encounters. Wild chances show as "up to", with the area level each kind starts at.
+
 ### Add-on (v1.597)
 
 - Earth Eater (Mythic): mix Arch Warden + Elder Dragon, both Lv.40. Heavy walking,
