@@ -11,6 +11,12 @@ Each day has up to three parts:
 
 ---
 
+## 2026-12-08
+
+### Add-on (v1.599)
+
+- Test eggs for a coming egg redesign, where each custom mob gets its own egg picture. They are hidden test items, not found in play.
+
 ## 2026-12-07
 
 ### Add-on (v1.598)
