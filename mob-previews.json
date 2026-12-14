@@ -86,7 +86,6 @@
   "bone_sheep": "previews/bone_sheep.png",
   "venom_sheep": "previews/venom_sheep.png",
   "zombie_wolf": "previews/zombie_wolf.png",
-  "frost_zombie": "previews/frost_zombie.png",
   "void_zombie": "previews/void_zombie.png",
   "ember_spider": "previews/ember_spider.png",
   "frost_spider": "previews/frost_spider.png",
@@ -283,5 +282,6 @@
   "lava_snake": "previews/lava_snake.png",
   "earth_eater": "previews/earth_eater.png",
   "gorilla": "previews/gorilla.png",
-  "spore_maw": "previews/spore_maw.png"
+  "spore_maw": "previews/spore_maw.png",
+  "frostbite": "previews/frostbite.png"
 }

@@ -11,6 +11,17 @@ Each day has up to three parts:
 
 ---
 
+## 2026-12-14
+
+### Add-on (next release)
+
+- **Frostbite replaces the Frost Zombie.** The Frostbite, the icy zombie from the game's latest update, can now be caught. It takes the Frost Zombie's place: the same Elite stats, Frost traits and attack, the same four recipes (Zombie + Stray, Zombie + Snow Golem, Zombie + Polar Bear, Husk + Stray), and wild Zombies can turn into one like before. It also spawns on its own in cold places.
+- **Your Frost Zombies become Frostbites** with the same level, stats, traits and name. If an old Frost Zombie ball goes missing in the change, the mob waits for you in your Mob Chest. Your Catch Log counts Frost Zombies as Frostbites.
+
+### Website
+
+- Mob Index: Frostbite takes the Frost Zombie's entry, with its own picture.
+
 ## 2026-12-08
 
 ### Add-on (v1.599)

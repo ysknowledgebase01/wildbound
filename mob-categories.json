@@ -79,10 +79,6 @@
     "type": "Poison",
     "family": "Snake"
   },
-  "cockatrice": {
-    "type": "Normal",
-    "family": "Chicken"
-  },
   "endbringer": {
     "type": "Omen",
     "family": "Reaper"
@@ -123,6 +119,10 @@
     "type": "Magic",
     "family": "Knight"
   },
+  "necrofire": {
+    "type": "Fire / Undead",
+    "family": "Fox"
+  },
   "dark_mage": {
     "type": "Magic",
     "family": "Mage"
@@ -139,13 +139,13 @@
     "type": "Metal",
     "family": "Mecha"
   },
+  "destroyer": {
+    "type": "Metal",
+    "family": "Creeper"
+  },
   "kagerog": {
     "type": "Soldier",
     "family": "Frog"
-  },
-  "necrofire": {
-    "type": "Fire / Undead",
-    "family": "Fox"
   },
   "shadow_hopper": {
     "type": "Void",
@@ -159,6 +159,14 @@
     "type": "Normal",
     "family": "Llama"
   },
+  "dragon_knight": {
+    "type": "Normal",
+    "family": "Knight"
+  },
+  "cockatrice": {
+    "type": "Normal",
+    "family": "Chicken"
+  },
   "end_dragon": {
     "type": "Void",
     "family": "Dragon"
@@ -168,10 +176,6 @@
     "family": "Crab"
   },
   "dark_knight": {
-    "type": "Normal",
-    "family": "Knight"
-  },
-  "dragon_knight": {
     "type": "Normal",
     "family": "Knight"
   },
@@ -186,6 +190,10 @@
   "zombie_overlord": {
     "type": "Undead",
     "family": "Zombie"
+  },
+  "creeper_overlord": {
+    "type": "Normal",
+    "family": "Creeper"
   },
   "piglin_overlord": {
     "type": "Normal",
@@ -207,10 +215,6 @@
     "type": "Poison",
     "family": "Spider"
   },
-  "creeper_overlord": {
-    "type": "Normal",
-    "family": "Creeper"
-  },
   "chicken_overlord": {
     "type": "Normal",
     "family": "Chicken"
@@ -218,6 +222,10 @@
   "bee_overlord": {
     "type": "Poison",
     "family": "Bee"
+  },
+  "king_creeper": {
+    "type": "Normal",
+    "family": "Creeper"
   },
   "king_zombie": {
     "type": "Undead",
@@ -242,10 +250,6 @@
   "king_spider": {
     "type": "Poison",
     "family": "Spider"
-  },
-  "king_creeper": {
-    "type": "Normal",
-    "family": "Creeper"
   },
   "king_chicken": {
     "type": "Normal",
@@ -274,10 +278,6 @@
   "gorilla": {
     "type": "Normal",
     "family": "Ape"
-  },
-  "destroyer": {
-    "type": "Metal",
-    "family": "Creeper"
   },
   "wraithwolf": {
     "type": "Spirit",
@@ -459,9 +459,17 @@
     "type": "Void",
     "family": "Polar Bear"
   },
+  "anglerfish": {
+    "type": "Normal",
+    "family": "Fish"
+  },
   "fang_guard": {
     "type": "Wild",
     "family": "Wolf"
+  },
+  "gold_golem": {
+    "type": "Metal",
+    "family": "Golem"
   },
   "war_piglin": {
     "type": "Normal",
@@ -470,10 +478,6 @@
   "shark": {
     "type": "Wild",
     "family": "Shark"
-  },
-  "gold_golem": {
-    "type": "Metal",
-    "family": "Golem"
   },
   "storm_golem": {
     "type": "Storm",
@@ -494,10 +498,6 @@
   "gilded_hoglin": {
     "type": "Metal",
     "family": "Hoglin"
-  },
-  "anglerfish": {
-    "type": "Normal",
-    "family": "Fish"
   },
   "wild_lion": {
     "type": "Wild",
@@ -538,6 +538,10 @@
   "cubine": {
     "type": "Void",
     "family": "Humanoid"
+  },
+  "star_floater": {
+    "type": "Holy",
+    "family": "Spirit"
   },
   "iron_turtle": {
     "type": "Metal",
@@ -647,7 +651,7 @@
     "type": "Normal",
     "family": "Chicken"
   },
-  "frost_zombie": {
+  "frostbite": {
     "type": "Frost",
     "family": "Zombie"
   },
@@ -890,10 +894,6 @@
   "hoglin": {
     "type": "Normal",
     "family": "Hoglin"
-  },
-  "star_floater": {
-    "type": "Holy",
-    "family": "Spirit"
   },
   "sniffer": {
     "type": "Normal",
