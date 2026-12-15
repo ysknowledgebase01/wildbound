@@ -13,10 +13,11 @@ Each day has up to three parts:
 
 ## 2026-12-14
 
-### Add-on (next release)
+### Add-on (v1.600)
 
 - **Frostbite replaces the Frost Zombie.** The Frostbite, the icy zombie from the game's latest update, can now be caught. It takes the Frost Zombie's place: the same Elite stats, Frost traits and attack, the same four recipes (Zombie + Stray, Zombie + Snow Golem, Zombie + Polar Bear, Husk + Stray), and wild Zombies can turn into one like before. It also spawns on its own in cold places.
 - **Your Frost Zombies become Frostbites** with the same level, stats, traits and name. If an old Frost Zombie ball goes missing in the change, the mob waits for you in your Mob Chest. Your Catch Log counts Frost Zombies as Frostbites.
+- **New eggs:** every custom mob's egg now shows its face or main feature, so you can tell them apart at a glance. Recoloured mobs keep a coloured egg in their own colours. Boss-tier mobs and up get a bigger, more detailed egg, Kings and Overlords wear a crown, and Mythics and Overlords have a red rim.
 
 ### Website
 
