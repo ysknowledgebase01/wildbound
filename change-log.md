@@ -11,6 +11,15 @@ Each day has up to three parts:
 
 ---
 
+## 2026-12-15
+
+### Add-on (v1.601)
+
+- **New minigame: Coin Chase.** Grab the coins scattered over the land while the Reaper hunts you. It waits 10 seconds at the land's Console, then chases the nearest player it can see. It gets faster the longer it goes without a catch, and warps closer if nobody comes near for 30 seconds. One touch and you lose every coin you've collected; they drop back into the field. Crouch to turn into the block beside you for 10 seconds and the Reaper loses you; jump to come out. Coins left on the ground move somewhere else after 20 seconds. Your coin count shows on screen during the round, and the most coins at the end wins.
+- **Pick how long a game lasts.** Every minigame's start screen now has a slider for the game length (or the round length in Musical Chairs).
+- **Leaving the play area no longer throws you out at once.** Step off the land and a big countdown gives you 5 seconds to come back, then you're pulled back to the start. The third time you stay out, you're out of the game.
+- **No more hiding in deep cracks or up high.** Going too far up or down during a minigame pulls you back to the start with a penalty: you become It in Tag and Hide and Seek, or lose points, coins, a hit or crown time in the games that have them. The range is 30 blocks up and down, and land owners and co-owners can set it from 10 to 100 for their own land in the Console's Game Mode menu.
+
 ## 2026-12-14
 
 ### Add-on (v1.600)
