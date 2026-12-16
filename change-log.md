@@ -13,6 +13,10 @@ Each day has up to three parts:
 
 ## 2026-12-15
 
+### Add-on (v1.602)
+
+- **Coin Chase fixes:** the Reaper no longer gets stuck at the Console in underground bases. It starts in the open beside the Console and warps closer if it's walled in. Coins now land near the Console or a player, and in an underground base they land in the base instead of the field above.
+
 ### Add-on (v1.601)
 
 - **New minigame: Coin Chase.** Grab the coins scattered over the land while the Reaper hunts you. It waits 10 seconds at the land's Console, then chases the nearest player it can see. It gets faster the longer it goes without a catch, and warps closer if nobody comes near for 30 seconds. One touch and you lose every coin you've collected; they drop back into the field. Crouch to turn into the block beside you for 10 seconds and the Reaper loses you; jump to come out. Coins left on the ground move somewhere else after 20 seconds. Your coin count shows on screen during the round, and the most coins at the end wins.
